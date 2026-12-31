@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://myavsc.com/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://myavsc.com/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://myavsc.com/video-calibration</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://myavsc.com/audio-calibration</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://myavsc.com/about</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://myavsc.com/about</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://myavsc.com/contact</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://myavsc.com/tv-calibration</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://myavsc.com/projector-calibration</loc><lastmod>2026-12-30</lastmod></url>
@@ -13,4 +13,7 @@
   <url><loc>https://myavsc.com/franklin-home-theater-calibration</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://myavsc.com/brentwood-home-theater-calibration</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://myavsc.com/murfreesboro-home-theater-calibration</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://myavsc.com/traveling-home-theater-calibration</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://myavsc.com/atlanta-home-theater-calibration</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://myavsc.com/bowling-green-ky-home-theater-calibration</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
